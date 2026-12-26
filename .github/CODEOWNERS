@@ -2,13 +2,13 @@
 # The last matching pattern wins.
 
 # Default owners for everything
-*                      @Aidenthebest6789 @1chenyip @meloburr
+*                      @1chenyip @meloburr
 
 # Automation and repository settings
-/.github/              @Aidenthebest6789 @1chenyip @meloburr
+/.github/              @1chenyip @meloburr
 
 # Legal and policy files
-/LICENSE               @Aidenthebest6789 @1chenyip @meloburr
-/SECURITY.md           @Aidenthebest6789 @1chenyip @meloburr
-/CODE_OF_CONDUCT.md    @Aidenthebest6789 @1chenyip @meloburr
-/CONTRIBUTING.md       @Aidenthebest6789 @1chenyip @meloburr
+/LICENSE               @1chenyip @meloburr
+/SECURITY.md           @1chenyip @meloburr
+/CODE_OF_CONDUCT.md    @1chenyip @meloburr
+/CONTRIBUTING.md       @1chenyip @meloburr
