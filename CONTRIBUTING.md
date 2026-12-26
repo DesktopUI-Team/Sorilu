@@ -1,6 +1,6 @@
 # Contributing to Sorilu
 
-Thanks for helping! Sorilu is open source under GPL-3.0. Please be kind: see
+Thanks for helping! Sorilu's source code is open under the Sorilu Open Source Code License (see [LICENSE](LICENSE)). Please be kind: see
 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## How to contribute
@@ -17,7 +17,7 @@ Thanks for helping! Sorilu is open source under GPL-3.0. Please be kind: see
 - Do not add telemetry, trackers, ads or new network destinations without discussing it in an
   issue first.
 - Do not commit secrets, keys, `.env` files or build output.
-- Your contribution is licensed under GPL-3.0, the same as the project.
+- By contributing, you agree your code contribution is covered by the project's license. Assets are excluded from it (see [LICENSE](LICENSE)).
 
 ## Rules for wallpapers and images
 

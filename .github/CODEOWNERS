@@ -1,4 +1,14 @@
 # Code owners are asked to review pull requests that touch these paths.
-*                    @Aidenthebest6789 @1chenyip
-/.github/            @Aidenthebest6789 @1chenyip
-/LICENSE             @Aidenthebest6789 @1chenyip
+# The last matching pattern wins.
+
+# Default owners for everything
+*                      @Aidenthebest6789 @1chenyip
+
+# Automation and repository settings
+/.github/              @Aidenthebest6789 @1chenyip
+
+# Legal and policy files
+/LICENSE               @Aidenthebest6789 @1chenyip
+/SECURITY.md           @Aidenthebest6789 @1chenyip
+/CODE_OF_CONDUCT.md    @Aidenthebest6789 @1chenyip
+/CONTRIBUTING.md       @Aidenthebest6789 @1chenyip
