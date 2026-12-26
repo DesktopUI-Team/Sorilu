@@ -18,8 +18,7 @@ not guess commands in issues or pull requests.
 
 ## License
 
-The source code is licensed under the **GNU General Public License v3.0** (see [LICENSE](LICENSE)).
-
-Wallpaper images, artwork and branding may carry their own terms and are not automatically
-covered by the code license. Contributors must only submit images they created or have the right
-to share (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+Sorilu uses the **Sorilu Open Source Code License** (see [LICENSE](LICENSE)): the source code may be
+reused, while the UI, images, wallpapers, branding and other assets are excluded and no rights to
+them are granted. Only the Owner and the named person in the license may fork or redistribute the
+whole project. Read the file itself for the exact terms; this summary is not the license.
