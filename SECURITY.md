@@ -8,7 +8,6 @@ and what you can expect from us.
 
 Only the **latest stable release** and the current `main` branch receive security fixes.
 Older versions are not patched; please update first and check whether the problem still exists.
-Sorilu can update itself from public GitHub releases (Settings, Updates).
 
 ## How to report a vulnerability
 
